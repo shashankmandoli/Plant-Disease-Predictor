@@ -1,0 +1,1 @@
+Copyright (c) 2026 Shashank Mandoli. All Rights Reserved. This code and associated model weights are proprietary and may not be copied, modified, or distributed without explicit written permission.
