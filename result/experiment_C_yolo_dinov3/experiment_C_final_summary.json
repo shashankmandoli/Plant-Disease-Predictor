@@ -1,0 +1,33 @@
+{
+  "images_evaluated": 136,
+  "experiment_B": {
+    "Accuracy": 0.5,
+    "Macro Precision": 0.4848519536019536,
+    "Macro Recall": 0.4905145202020202,
+    "Macro F1": 0.460204552835627,
+    "Weighted Precision": 0.4882186849098615,
+    "Weighted Recall": 0.5,
+    "Weighted F1": 0.4656516187037475
+  },
+  "experiment_C": {
+    "Accuracy": 0.5220588235294118,
+    "Macro Precision": 0.5128077940577941,
+    "Macro Recall": 0.5099589646464646,
+    "Macro F1": 0.48210074992363994,
+    "Weighted Precision": 0.5137172604084368,
+    "Weighted Recall": 0.5220588235294118,
+    "Weighted F1": 0.48858465503380505
+  },
+  "accuracy_change_percentage_points": 2.2058823529411797,
+  "B_correct": 68,
+  "C_correct": 71,
+  "both_correct": 67,
+  "both_wrong": 64,
+  "rescued_B_wrong_to_C_correct": 4,
+  "damaged_B_correct_to_C_wrong": 1,
+  "mcnemar_exact_two_sided_p": 0.375,
+  "mcnemar_significant_at_0_05": false,
+  "YOLO_detected": 136,
+  "YOLO_detection_rate_percent": 100.0,
+  "YOLO_mean_confidence": 0.9570777968448752
+}

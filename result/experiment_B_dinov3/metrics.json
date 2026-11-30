@@ -1,0 +1,16 @@
+{
+    "experiment": "Experiment B - DINOv3 Frozen Feature Baseline",
+    "model": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+    "backbone_trainable": false,
+    "feature_dimension": 768,
+    "num_classes": 16,
+    "plantvillage_train_images": 18256,
+    "plantvillage_validation_images": 4565,
+    "plantdoc_test_images": 136,
+    "plantvillage_best_validation_accuracy": 0.9892661555312158,
+    "plantdoc_accuracy": 0.5,
+    "plantdoc_macro_precision": 0.4848519536019536,
+    "plantdoc_macro_recall": 0.4905145202020202,
+    "plantdoc_macro_f1": 0.460204552835627,
+    "seed": 42
+}

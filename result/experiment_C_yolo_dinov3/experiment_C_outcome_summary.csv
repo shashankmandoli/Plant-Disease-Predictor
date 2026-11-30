@@ -1,0 +1,5 @@
+category,count,percentage
+Both correct,67,49.26470588235294
+Both wrong,64,47.05882352941176
+B wrong → C correct (rescued),4,2.941176470588235
+B correct → C wrong (damaged),1,0.7352941176470588

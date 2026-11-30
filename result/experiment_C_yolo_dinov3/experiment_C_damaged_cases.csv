@@ -1,0 +1,2 @@
+index,true_label,B_prediction,C_prediction,B_correct,C_correct,change_type
+84,10,10,9,True,False,Damaged: B Correct → C Wrong

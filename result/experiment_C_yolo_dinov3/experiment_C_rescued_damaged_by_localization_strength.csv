@@ -1,0 +1,5 @@
+localization_group,Rescued,Damaged,Both Correct,Both Wrong,Net Change
+Strong (<50%),1,0,2,8,1
+Moderate (50–75%),1,0,4,6,1
+Weak (75–90%),1,0,9,4,1
+Very weak (>90%),1,1,52,46,0
