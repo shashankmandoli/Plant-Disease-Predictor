@@ -1,0 +1,126 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter / IPython temporary files
+.ipynb_checkpoints/
+.profile_default/
+ipython_config.py
+*.ipynb~
+*_backup.ipynb
+*_old.ipynb
+*_copy.ipynb
+*.tmp
+*.bak
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.json
+token.json
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Raw datasets and archives
+data/
+datasets/
+PlantVillage/
+PlantDoc/
+plantvillage/
+plantdoc/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.h5
+*.keras
+*.model
+*.bin
+
+# Model / dataset caches and training logs
+huggingface/
+.cache/huggingface/
+transformers_cache/
+torch_cache/
+wandb/
+runs/
+lightning_logs/
+mlruns/
+events.out.tfevents.*
+*.log
+
+# Generated features, tensors, and caches
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.arrow
+
+# Generated experiment outputs
+results/
+outputs/
+artifacts/
+checkpoints/
+features/
+plantdoc_crops/
+crops/
+xai/
+logs/
+
+# Large generated media
+*.mp4
+*.mov
+*.avi
+*.webm
+*.gif
+*.tif
+*.tiff
+
+# PDFs: uncomment if generated research PDFs should be ignored
+# *.pdf
+
+# Optional: explicitly allow selected small result figures
+# !docs/figures/
+# !docs/figures/*.png
+
+# Optional: allow documented, small, licensed sample data only
+# !data/sample/
+# !data/sample/README.md
